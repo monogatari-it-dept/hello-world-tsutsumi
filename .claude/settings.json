@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "git status", "git log", "git diff",
+      "git add", "git commit", "git push", "git pull"
+    ],
+    "deny": [
+      "git push --force",
+      "git reset --hard",
+      "rm -rf /"
+    ]
+  }
+}
